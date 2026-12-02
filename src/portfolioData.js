@@ -8,7 +8,7 @@ export const portfolioData = {
   "avatar_url": "/site-logo.png",
   "banner_url": "https://portfolio.campustry.in/studio",
   "contact_email": "pvsrinivas758@gmail.com",
-  "theme_id": "nihory_classic",
+  "theme_id": "hugo_academic_cv",
   "visibility": "public",
   "custom_slug": "pvsrinivas7583008893005",
   "portfolio_slot": 1,
